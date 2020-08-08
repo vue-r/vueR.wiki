@@ -9,7 +9,7 @@ Discussion Items
 1. Does `vue-next` give us anything specific that `vue2` does not from the perspective of an `R` user?
 1. How can we integrate router?
 1. How should we leverage the new abilities in `packer`?
-1. Can vue bring more interactivity to rmarkdown`?
+1. Can vue bring more interactivity to `rmarkdown`?
 1. Could `props` lead to a simpler version of crosstalk (underused as too intricate)?
 
 Thoughts
