@@ -8,6 +8,7 @@ Discussion Items
 1. What components and frameworks would we like to target?
 1. Does `vue-next` give us anything specific that `vue2` does not from the perspective of an `R` user?
 1. Can we use `vue-next` reactivity as a replacement for `Shiny.shinyapp.$inputValues`? [issue](https://github.com/vue-r/vueR/issues/6)
+1. Can we shift some control to vuex for ui/frontend state?  [issue](https://github.com/vue-r/vueR/issues/7)
 1. How can we integrate router?
 1. How should we leverage the new abilities in `packer`?
 1. Can vue bring more interactivity to `rmarkdown`?
