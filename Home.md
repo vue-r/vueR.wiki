@@ -15,4 +15,4 @@ Discussion Items
 1. Could `props` lead to a simpler version of crosstalk (underused as too intricate)?
 
 Thoughts
-1. vue can potentially make [custom shiny outputs](https://shiny.rstudio.com/articles/building-outputs.html) relevant; currently underused (perhaps htmlwidgets are easier)?
+1. vue can potentially make [custom shiny outputs](https://shiny.rstudio.com/articles/building-outputs.html) relevant; currently underused (perhaps htmlwidgets are easier)? [issue](https://github.com/vue-r/vueR/issues/8)
